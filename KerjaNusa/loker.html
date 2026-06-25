@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lowongan Kerja - KerjaNusa</title><link rel="stylesheet" href="css/style.css"><style>
+
+.search-box{
+max-width:700px;
+margin:40px auto;
+padding:0 20px;
+}
+
+.search-box input{
+width:100%;
+padding:15px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:16px;
+}
+
+</style></head>
+<body><header><h2>KerjaNusa</h2><nav>
+<a href="index.html">Beranda</a>
+<a href="loker.html">Lowongan</a>
+<a href="cvbuilder.html">Buat CV</a>
+</nav></header><section class="search-box"><input
+type="text"
+id="searchInput"
+placeholder="Cari pekerjaan..."
+onkeyup="cariLoker()"
+
+«»
+
+</section><section class="jobs"><h2>Daftar Lowongan Kerja</h2><div class="job-container" id="jobContainer"><div class="job-card">
+<h3>Programmer Junior</h3>
+<p>PT Digital Nusantara</p>
+<p>Yogyakarta</p>
+</div><div class="job-card">
+<h3>Admin Gudang</h3>
+<p>PT Maju Jaya</p>
+<p>Jakarta</p>
+</div><div class="job-card">
+<h3>Operator Produksi</h3>
+<p>PT Sukses Abadi</p>
+<p>Semarang</p>
+</div><div class="job-card">
+<h3>Customer Service</h3>
+<p>PT Nusantara Group</p>
+<p>Bandung</p>
+</div><div class="job-card">
+<h3>Staff Administrasi</h3>
+<p>PT Indonesia Maju</p>
+<p>Surabaya</p>
+</div><div class="job-card">
+<h3>Teknisi Komputer</h3>
+<p>PT Teknologi Indonesia</p>
+<p>Solo</p>
+</div><div class="job-card">
+<h3>Kasir</h3>
+<p>PT Retail Indonesia</p>
+<p>Bekasi</p>
+</div><div class="job-card">
+<h3>Desain Grafis</h3>
+<p>PT Kreatif Media</p>
+<p>Malang</p>
+</div><div class="job-card">
+<h3>Web Developer</h3>
+<p>PT Coding Indonesia</p>
+<p>Jakarta</p>
+</div><div class="job-card">
+<h3>Data Entry</h3>
+<p>PT Data Nusantara</p>
+<p>Semarang</p>
+</div><div class="job-card">
+<h3>IT Support</h3>
+<p>PT Teknologi Maju</p>
+<p>Bandung</p>
+</div><div class="job-card">
+<h3>Operator Mesin</h3>
+<p>PT Industri Sejahtera</p>
+<p>Karawang</p>
+</div></div></section><footer>
+© 2026 KerjaNusa
+</footer><script>
+
+function cariLoker(){
+
+let input =
+document.getElementById("searchInput")
+.value
+.toLowerCase();
+
+let cards =
+document.querySelectorAll(".job-card");
+
+cards.forEach(function(card){
+
+let text =
+card.innerText.toLowerCase();
+
+if(text.includes(input)){
+card.style.display="block";
+}else{
+card.style.display="none";
+}
+
+});
+
+}
+
+</script></body>
+</html>
